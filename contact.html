@@ -1,0 +1,64 @@
+<div style="text-align:center; margin-top:40px;"><img style="width:40%;" src="image06.jpg"></div>
+
+<div style="text-align:center; margin-top:40px;">
+<a style="padding-right:20px; font-size:30px;" href="homehero.html"><b><i>Home</i></b></a>
+<a style="padding-right:20px; font-size:30px;" href="about.html"> <b><i>About</i></b></a>
+<a style="padding-right:20px; font-size:30px;" href="services.html"> <b><i>Services</i></b></a>
+<a style="padding-right:20px; font-size:30px;" href="contact.html"> <b><i>Contact</i></b></a>
+</div>
+
+<h1 style="font-size:50px; text-align:center;"><u> Contact Page</u> </h1>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contact-container">
+        <h4 style="font-size:50px; text-align:center;">Contact Us</h4>
+          <p style="font-size:20px; text-align:center;" >Fill out the form below and we'll get back to you soon.</p>
+
+        <form id="contactForm">
+            <div  style="text-align:center; " >
+            <label for="name" style= margin-left:40px;><h4>Name:</h4></label>
+            <input type="text" id="name" name="name" placeholder="Your Name" row="3" required>
+            </div>
+
+            <div style="text-align:center;" >
+               
+            <label for="email" style= margin-left:40px;><h4>Email:</h4></label>
+            <input type="email" id="email" name="email" placeholder="Your Email" row="3"required>
+            </div>
+
+             <div style="text-align:center;">
+            <label for="subject" style= margin-left:40px;><h4> Subject:</h4></label>                
+            <select id="subject" name="subject">
+            <option value="option1">home services </option>
+            <option value="option2">kitchen services </option>
+            <option value="option3">bathroom services </option>
+            <option value="option3">salon treatment </option>
+            </select>
+            </div>
+
+              <div style="text-align:center;">
+            <label for="message" style= margin-left:40px;><h4>Message:</h4></label>
+            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit"><b><h3>Send Message</h3></b></button>
+            </div>
+        </form>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<hr>
+
+
+
+
+ 
